@@ -10,11 +10,9 @@
 const products = ["Õunad", "Piim", "Leib", "Juust", "Tomatid", "Kanafilee", "Muna", "Sibul", "Apelsinid", "Riis", "Jogurt", "Kartul", "Kalafilee", "Pasta", "Jogurtijook", "Porgandid", "Virsikud", "Pähklid", "Rosinad", "Kapsas", "Kreeka jogurt", "Veiseliha", "Banaanid", "Oliivid", "Mandlid", "Magus kartul", "Greibid"];
 
 
-
-
-
-
-
+for (let i = 0; i < products.length; i++) {
+    console.log(i + 1 + ". " + products[i]);
+}
 
 
 // Temperatuurid
@@ -40,3 +38,4 @@ const temperatures = [
 
 
 const months = "Jaanuar, Veebruar, Märts, Aprill, Mai, Juuni, Juuli, August, September, Oktoober, November, Detsember";
+

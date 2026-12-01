@@ -12,7 +12,6 @@ else {
     console.log("Arv on negatiivne");
 }
 
-
 // Restoran
 
 let bron = Number(prompt("Mitu inimest on broneeringus?"));
